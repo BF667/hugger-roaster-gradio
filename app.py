@@ -11,7 +11,7 @@ DB_PATH = Path("roasts.db")
 
 pipe = pipeline(
     "text-generation",
-    model="meta-llama/Llama-3.1-8B-Instruct",
+    model="Qwen/Qwen2.5-0.5B-Instruct",
     device_map="auto",
     torch_dtype=torch.bfloat16,
 )
